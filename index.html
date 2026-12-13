@@ -1,0 +1,69 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Soleris Studio</title><meta name="claude:search" content="Website of an independent one-person studio making apps, games and music, available in five languages. It presents the studio, shows its first app, a meditation and sleep app, with links to its support, privacy and terms pages, and says the site is still in development. Dark navy and gold look with a crescent moon mark."><meta name="description" content="Independent studio · apps, games, music"><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%230d1430%22%2F%3E%3Cmask%20id%3D%22m%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%2241%22%20cy%3D%2224%22%20r%3D%2219%22%20fill%3D%22%23000%22%2F%3E%3C%2Fmask%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2222%22%20fill%3D%22%23f2b84b%22%20mask%3D%22url(%23m)%22%2F%3E%3C%2Fsvg%3E"><link rel="stylesheet" href="fonts/fonts.css"><style>:root{--bg:#0d1430;--card:#161f45;--line:#263064;--ink:#f3efe4;--mute:#aab0c8;--gold:#f2b84b}
+@media (prefers-color-scheme: light){:root:not([data-theme=dark]){--bg:#fbf6ea;--card:#ffffff;--line:#e8dfc8;--ink:#1d2557;--mute:#5a6085;--gold:#8a5a00}}
+:root[data-theme=light]{--bg:#fbf6ea;--card:#ffffff;--line:#e8dfc8;--ink:#1d2557;--mute:#5a6085;--gold:#8a5a00}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:28px 18px 48px}a{color:var(--gold)}
+header{display:flex;align-items:center;gap:14px}header svg{width:52px;height:52px;color:var(--gold);flex:none}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:500;line-height:1.2;margin:0}h1{font-size:2rem;letter-spacing:.01em}
+h2{font-size:1.45rem;margin:40px 0 12px}h3{font-size:1.1rem}.tag{color:var(--mute);font-size:.95rem;margin:2px 0 0}
+nav.l{display:flex;flex-wrap:wrap;gap:6px;margin:20px 0 0}nav.l button{font:inherit;font-size:.9rem;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:6px 12px;cursor:pointer}
+nav.l button[aria-pressed="true"]{border-color:var(--gold)}section[data-l]{display:none}section[data-l].on{display:block}
+.wip{display:flex;gap:12px;align-items:flex-start;margin:24px 0 0;padding:14px 16px;border:1px dashed var(--gold);border-radius:14px}
+.wip i{flex:none;width:10px;height:10px;margin-top:8px;border-radius:50%;background:var(--gold);animation:p 2.4s ease-in-out infinite}
+@keyframes p{50%{opacity:.35}}@media (prefers-reduced-motion: reduce){.wip i{animation:none}}
+.lead{font-size:1.08rem}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}@media (max-width:640px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}.card p{margin:.4em 0 0;color:var(--mute)}
+.proj{display:flex;gap:16px;align-items:flex-start}.proj img{width:64px;height:64px;border-radius:15px;flex:none}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}.badge{font-size:.78rem;border:1px solid var(--gold);color:var(--gold);border-radius:99px;padding:1px 9px;white-space:nowrap}
+.links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;font-size:.95rem}.more{margin-top:12px}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--mute);font-size:.9rem}</style></head><body><main>
+<header><svg viewBox="0 0 64 64" aria-hidden="true"><defs><mask id="m"><rect width="64" height="64" fill="#fff"/><circle cx="41" cy="24" r="19" fill="#000"/></mask></defs><circle cx="32" cy="32" r="24" fill="currentColor" mask="url(#m)"/></svg><div><h1>Soleris Studio</h1><p class="tag" data-l="fr" lang="fr" hidden>Studio indépendant · applications, jeux, musique</p><p class="tag" data-l="en" lang="en" hidden>Independent studio · apps, games, music</p><p class="tag" data-l="es" lang="es" hidden>Estudio independiente · apps, juegos, música</p><p class="tag" data-l="it" lang="it" hidden>Studio indipendente · app, giochi, musica</p><p class="tag" data-l="de" lang="de" hidden>Unabhängiges Studio · Apps, Spiele, Musik</p></div></header>
+<nav class="l"><button data-l="fr" lang="fr">Français</button><button data-l="en" lang="en">English</button><button data-l="es" lang="es">Español</button><button data-l="it" lang="it">Italiano</button><button data-l="de" lang="de">Deutsch</button></nav>
+<section data-l="fr" lang="fr"><div class="wip" role="status"><i></i><span>En développement : le site et les projets du studio se construisent en ce moment.</span></div>
+<h2>Le studio</h2><p class="lead">Soleris Studio est un studio indépendant tenu par une seule personne, qui s’occupe de tout, de la première idée à la sortie.</p>
+<div class="grid"><div class="card"><h3>Applications</h3><p>Des outils simples et soignés pour le quotidien. Eolune est la première.</p></div><div class="card"><h3>Jeux</h3><p>Des jeux vidéo, en préparation.</p></div><div class="card"><h3>Musique</h3><p>De la musique électronique, produite au studio.</p></div></div>
+<h2>Projets</h2>
+<div class="card proj"><img src="icon.png" alt=""><div><div class="row"><h3>Eolune</h3><span class="badge">En développement</span></div><p>Respirer, méditer, mieux dormir. Bientôt sur iPhone et Android, en 5 langues.</p>
+<div class="links"><a href="eolune/index.html?lang=fr">Assistance</a><a href="eolune/privacy.html?lang=fr">Confidentialité</a><a href="eolune/terms.html?lang=fr">Conditions</a></div></div></div>
+<div class="card more"><div class="row"><p style="margin:0">D’autres projets arrivent : des jeux et de la musique.</p><span class="badge">Bientôt</span></div></div>
+<h2>Contact</h2><p>Une question, une idée ou une proposition ? Écris à <a href="mailto:contact@soleris.app">contact@soleris.app</a></p></section>
+<section data-l="en" lang="en"><div class="wip" role="status"><i></i><span>In development: the studio’s website and projects are being built right now.</span></div>
+<h2>The studio</h2><p class="lead">Soleris Studio is an independent studio run by one person, who handles everything from the first idea to the release.</p>
+<div class="grid"><div class="card"><h3>Apps</h3><p>Simple, carefully made tools for everyday life. Eolune is the first one.</p></div><div class="card"><h3>Games</h3><p>Video games, in the works.</p></div><div class="card"><h3>Music</h3><p>Electronic music, produced in the studio.</p></div></div>
+<h2>Projects</h2>
+<div class="card proj"><img src="icon.png" alt=""><div><div class="row"><h3>Eolune</h3><span class="badge">In development</span></div><p>Breathe, meditate, sleep better. Coming soon to iPhone and Android, in 5 languages.</p>
+<div class="links"><a href="eolune/index.html?lang=en">Support</a><a href="eolune/privacy.html?lang=en">Privacy</a><a href="eolune/terms.html?lang=en">Terms</a></div></div></div>
+<div class="card more"><div class="row"><p style="margin:0">More projects are on the way: games and music.</p><span class="badge">Coming soon</span></div></div>
+<h2>Contact</h2><p>A question, an idea or a proposal? Write to <a href="mailto:contact@soleris.app">contact@soleris.app</a></p></section>
+<section data-l="es" lang="es"><div class="wip" role="status"><i></i><span>En desarrollo: la web y los proyectos del estudio se están construyendo ahora mismo.</span></div>
+<h2>El estudio</h2><p class="lead">Soleris Studio es un estudio independiente llevado por una sola persona, que se ocupa de todo, desde la primera idea hasta el lanzamiento.</p>
+<div class="grid"><div class="card"><h3>Aplicaciones</h3><p>Herramientas sencillas y cuidadas para el día a día. Eolune es la primera.</p></div><div class="card"><h3>Juegos</h3><p>Videojuegos, en preparación.</p></div><div class="card"><h3>Música</h3><p>Música electrónica, producida en el estudio.</p></div></div>
+<h2>Proyectos</h2>
+<div class="card proj"><img src="icon.png" alt=""><div><div class="row"><h3>Eolune</h3><span class="badge">En desarrollo</span></div><p>Respirar, meditar, dormir mejor. Muy pronto en iPhone y Android, en 5 idiomas.</p>
+<div class="links"><a href="eolune/index.html?lang=es">Ayuda</a><a href="eolune/privacy.html?lang=es">Privacidad</a><a href="eolune/terms.html?lang=es">Condiciones</a></div></div></div>
+<div class="card more"><div class="row"><p style="margin:0">Llegan más proyectos: juegos y música.</p><span class="badge">Próximamente</span></div></div>
+<h2>Contacto</h2><p>¿Una pregunta, una idea o una propuesta? Escribe a <a href="mailto:contact@soleris.app">contact@soleris.app</a></p></section>
+<section data-l="it" lang="it"><div class="wip" role="status"><i></i><span>In sviluppo: il sito e i progetti dello studio sono in costruzione proprio ora.</span></div>
+<h2>Lo studio</h2><p class="lead">Soleris Studio è uno studio indipendente gestito da una sola persona, che si occupa di tutto, dalla prima idea all’uscita.</p>
+<div class="grid"><div class="card"><h3>App</h3><p>Strumenti semplici e curati per la vita di tutti i giorni. Eolune è la prima.</p></div><div class="card"><h3>Giochi</h3><p>Videogiochi, in preparazione.</p></div><div class="card"><h3>Musica</h3><p>Musica elettronica, prodotta in studio.</p></div></div>
+<h2>Progetti</h2>
+<div class="card proj"><img src="icon.png" alt=""><div><div class="row"><h3>Eolune</h3><span class="badge">In sviluppo</span></div><p>Respirare, meditare, dormire meglio. Presto su iPhone e Android, in 5 lingue.</p>
+<div class="links"><a href="eolune/index.html?lang=it">Assistenza</a><a href="eolune/privacy.html?lang=it">Privacy</a><a href="eolune/terms.html?lang=it">Condizioni</a></div></div></div>
+<div class="card more"><div class="row"><p style="margin:0">Altri progetti in arrivo: giochi e musica.</p><span class="badge">Presto</span></div></div>
+<h2>Contatti</h2><p>Una domanda, un’idea o una proposta? Scrivi a <a href="mailto:contact@soleris.app">contact@soleris.app</a></p></section>
+<section data-l="de" lang="de"><div class="wip" role="status"><i></i><span>In Entwicklung: Die Website und die Projekte des Studios entstehen gerade.</span></div>
+<h2>Das Studio</h2><p class="lead">Soleris Studio ist ein unabhängiges Studio, das von einer einzigen Person geführt wird – von der ersten Idee bis zur Veröffentlichung.</p>
+<div class="grid"><div class="card"><h3>Apps</h3><p>Einfache, sorgfältig gemachte Werkzeuge für den Alltag. Eolune ist die erste.</p></div><div class="card"><h3>Spiele</h3><p>Videospiele, in Vorbereitung.</p></div><div class="card"><h3>Musik</h3><p>Elektronische Musik, im Studio produziert.</p></div></div>
+<h2>Projekte</h2>
+<div class="card proj"><img src="icon.png" alt=""><div><div class="row"><h3>Eolune</h3><span class="badge">In Entwicklung</span></div><p>Atmen, meditieren, besser schlafen. Bald für iPhone und Android, in 5 Sprachen.</p>
+<div class="links"><a href="eolune/index.html?lang=de">Hilfe</a><a href="eolune/privacy.html?lang=de">Datenschutz</a><a href="eolune/terms.html?lang=de">Bedingungen</a></div></div></div>
+<div class="card more"><div class="row"><p style="margin:0">Weitere Projekte folgen: Spiele und Musik.</p><span class="badge">Demnächst</span></div></div>
+<h2>Kontakt</h2><p>Eine Frage, eine Idee oder ein Vorschlag? Schreib an <a href="mailto:contact@soleris.app">contact@soleris.app</a></p></section>
+<footer>© 2026 Soleris Studio</footer>
+</main><script>(function(){var L=["fr","en","es","it","de"],q=new URLSearchParams(location.search).get("lang"),l=q;
+if(L.indexOf(l)<0){l=null;var n=navigator.languages||[navigator.language||""];for(var i=0;i<n.length&&!l;i++){var k=String(n[i]).slice(0,2);if(L.indexOf(k)>=0)l=k;}}l=l||"en";
+function show(x){document.documentElement.lang=x;document.querySelectorAll("section[data-l]").forEach(function(s){s.classList.toggle("on",s.dataset.l===x)});
+document.querySelectorAll("p.tag").forEach(function(p){p.hidden=p.dataset.l!==x});
+document.querySelectorAll("nav.l button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.l===x)});}
+document.querySelectorAll("nav.l button").forEach(function(b){b.onclick=function(){show(b.dataset.l)}});show(l);})();</script></body></html>
