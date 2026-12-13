@@ -17,7 +17,23 @@ nav.l button[aria-pressed="true"]{border-color:var(--gold)}section[data-l]{displ
 .proj{display:flex;gap:16px;align-items:flex-start}.proj img{width:64px;height:64px;border-radius:15px;flex:none}
 .row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}.badge{font-size:.78rem;border:1px solid var(--gold);color:var(--gold);border-radius:99px;padding:1px 9px;white-space:nowrap}
 .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;font-size:.95rem}.more{margin-top:12px}
-footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--mute);font-size:.9rem}</style></head><body><main>
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--mute);font-size:.9rem}</style><style>#sl-intro{position:fixed;inset:0;z-index:2147483000;background:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:1;transition:opacity .55s ease}
+#sl-intro.out{opacity:0;pointer-events:none}
+#sl-intro video,#sl-intro img{width:min(86vmin,560px);height:min(86vmin,560px);object-fit:contain;filter:brightness(1.025);-webkit-mask-image:radial-gradient(circle,#000 58%,transparent 72%);mask-image:radial-gradient(circle,#000 58%,transparent 72%)}
+#sl-intro img{position:absolute}
+#sl-intro video{position:relative}
+</style></head><body><div id="sl-intro" role="img" aria-label="Soleris Studio"><img src="intro/poster.jpg" alt="" aria-hidden="true"><video src="intro/soleris-intro.mp4" poster="intro/poster.jpg" muted playsinline autoplay preload="auto" aria-hidden="true"></video></div>
+<script>(function(){var o=document.getElementById("sl-intro");if(!o)return;
+var skip=false;try{skip=sessionStorage.getItem("sl.intro")==="1"||(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches);}catch(e){}
+if(skip){o.remove();return;}
+var d=false,v=o.querySelector("video");if(v)v.muted=true;
+function end(){if(d)return;d=true;try{sessionStorage.setItem("sl.intro","1");}catch(e){}o.classList.add("out");setTimeout(function(){o.remove();},700);}
+o.addEventListener("click",end);o.addEventListener("keydown",end);
+if(v){v.addEventListener("ended",end);v.addEventListener("error",end);
+var p=v.play();if(p&&p.catch)p.catch(end);
+setTimeout(function(){if(!d&&v.currentTime<0.05)end();},2500);}
+setTimeout(end,5500);})();
+</script><main>
 <header><img src="logo.png" alt="Soleris Studio" width="56" height="56"><div><h1>Soleris Studio</h1><p class="tag" data-l="fr" lang="fr" hidden>Studio indépendant · applications, jeux, musique</p><p class="tag" data-l="en" lang="en" hidden>Independent studio · apps, games, music</p><p class="tag" data-l="es" lang="es" hidden>Estudio independiente · apps, juegos, música</p><p class="tag" data-l="it" lang="it" hidden>Studio indipendente · app, giochi, musica</p><p class="tag" data-l="de" lang="de" hidden>Unabhängiges Studio · Apps, Spiele, Musik</p></div></header>
 <nav class="l"><button data-l="fr" lang="fr">Français</button><button data-l="en" lang="en">English</button><button data-l="es" lang="es">Español</button><button data-l="it" lang="it">Italiano</button><button data-l="de" lang="de">Deutsch</button></nav>
 <section data-l="fr" lang="fr"><div class="wip" role="status"><i></i><span>En développement : le site et les projets du studio se construisent en ce moment.</span></div>
