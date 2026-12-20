@@ -82,4 +82,4 @@ if(L.indexOf(l)<0){l=null;var n=navigator.languages||[navigator.language||""];fo
 function show(x){document.documentElement.lang=x;document.querySelectorAll("section[data-l]").forEach(function(s){s.classList.toggle("on",s.dataset.l===x)});
 document.querySelectorAll("p.tag").forEach(function(p){p.hidden=p.dataset.l!==x});
 document.querySelectorAll("nav.l button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.l===x)});}
-document.querySelectorAll("nav.l button").forEach(function(b){b.onclick=function(){show(b.dataset.l)}});show(l);})();</script></body></html>
+function setUrl(x){try{var u=new URL(location.href);u.searchParams.set("lang",x);history.replaceState(null,"",u)}catch(e){}}document.querySelectorAll("nav.l button").forEach(function(b){b.onclick=function(){show(b.dataset.l);setUrl(b.dataset.l)}});show(l);})();</script></body></html>
