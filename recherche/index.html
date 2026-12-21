@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Soleris Studio cherche des testeurs, des relecteurs et des retours pour Eolune."><link rel="canonical" href="https://soleris.app/recherche/"><link rel="icon" type="image/png" href="../favicon.png"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<title>Ce que Soleris recherche</title>
+<link rel="stylesheet" href="../fonts/fonts.css">
+<style>
+:root{color-scheme:dark;--bg:#0d1430;--card:#161f45;--line:#263064;--ink:#f3efe4;--mute:#aab0c8;--acc:#f2b84b;--ctl:#7b86c4;--sun:#feb606;--coral:#ff6f65;--indigo:#823cff;--on:#0d1430}
+@media (prefers-color-scheme:light){:root:not([data-theme=dark]){color-scheme:light;--bg:#fbf6ea;--card:#fff;--line:#e8dfc8;--ink:#1d2557;--mute:#5a6085;--acc:#8a5a00;--ctl:#7c82a5}}
+:root[data-theme=light]{color-scheme:light;--bg:#fbf6ea;--card:#fff;--line:#e8dfc8;--ink:#1d2557;--mute:#5a6085;--acc:#8a5a00;--ctl:#7c82a5}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+a{color:var(--acc)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:500;letter-spacing:-.015em;margin:0}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.05}
+h2{font-size:clamp(26px,4vw,34px);line-height:1.1;margin-bottom:12px}
+h3{font-size:20px;line-height:1.2}
+.w{max-width:1100px;margin:0 auto;padding:0 24px}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:22px;padding-bottom:22px}
+.name{font-family:Fraunces,Georgia,serif;font-size:22px;font-weight:500}
+.badge{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--acc);border:1px solid var(--acc);border-radius:999px;padding:3px 12px;white-space:nowrap}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--acc);animation:p 2.4s ease-in-out infinite}
+@keyframes p{50%{opacity:.3}}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center;padding-top:24px;padding-bottom:56px}
+.lead{font-size:19px;margin:20px 0 0;max-width:34em}
+.lead+.lead{margin-top:12px}
+.sig{color:var(--mute);margin-top:20px}
+.hero svg{width:100%;height:auto;display:block;border-radius:24px}
+section{padding:56px 0}
+section.alt{background:var(--card)}
+.intro{color:var(--mute);max-width:40em;margin:0 0 28px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:28px 0 0;padding:0;list-style:none;counter-reset:none}
+.steps li{position:relative;padding:22px 16px 0 0;border-top:4px solid var(--line)}
+.steps li.done{border-color:var(--acc)}
+.steps li.now{border-image:linear-gradient(90deg,var(--acc) 50%,var(--line) 50%) 1}
+.steps b{display:block;font-size:17px}
+.steps span{color:var(--mute);font-size:15px}
+.steps li::before{content:"";position:absolute;top:-10px;left:0;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--line)}
+.steps li.done::before,.steps li.now::before{border-color:var(--acc)}
+.steps li.done::before{background:var(--acc)}
+.alt .steps li::before{background:var(--card)}.alt .steps li.done::before{background:var(--acc)}
+.proj{display:flex;gap:18px;align-items:flex-start;margin-top:8px}
+.proj img{width:72px;height:72px;border-radius:16px;flex:none}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 22px 20px}
+.alt .card{background:var(--bg)}
+.card .n{font-family:Fraunces,Georgia,serif;font-size:40px;line-height:1;color:var(--acc);margin-bottom:10px}
+.card p{margin:8px 0 0;color:var(--mute)}
+.card .how{color:var(--ink);font-size:15px;margin-top:12px}
+.rules{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 32px}
+.rules li{padding:14px 0;border-bottom:1px solid var(--line)}
+.rules b{display:block}
+.rules span{color:var(--mute)}
+.cta{background:var(--sun);color:var(--on)}
+.cta .w{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
+.cta h2{color:var(--on)}
+.cta p{margin:0}
+.mail{background:var(--on);color:#f3efe4;border-radius:16px;padding:22px}
+.mail .addr{font-family:Fraunces,Georgia,serif;font-size:clamp(22px,3vw,28px);overflow-wrap:anywhere}
+.mail .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.mail a{color:#f2b84b}
+button{font:600 16px/1 Figtree,system-ui,sans-serif;min-height:44px;padding:0 20px;border-radius:999px;border:0;background:var(--sun);color:var(--on);cursor:pointer;transition:transform .15s}
+button:active{transform:scale(.97)}
+.mail small{display:block;color:#aab0c8;margin-top:12px;font-size:14px}
+.subj{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.subj span{font-size:14px;font-weight:600;border:1px solid rgba(13,20,48,.45);border-radius:999px;padding:4px 12px}
+footer{padding:28px 0 40px;color:var(--mute);font-size:15px}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+@media (max-width:760px){.hero .w,.cta .w{grid-template-columns:minmax(0,1fr)}.hero svg{max-height:300px}.grid,.rules{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr) minmax(0,1fr);row-gap:28px}}
+@media (prefers-reduced-motion:reduce){.badge i{animation:none}button{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="w"><a class="name" href="../" style="color:inherit;text-decoration:none">Soleris Studio</a><span class="badge" role="status"><i></i>En développement</span></div></header>
+
+<div class="hero"><div class="w">
+<div>
+<h1>Un petit studio cherche ses premières personnes.</h1>
+<p class="lead">Je fais Soleris Studio tout seul, sur mon temps libre. Des applis, des jeux, de la musique. Pour l'instant, rien n'est sorti : tout se construit en ce moment.</p>
+<p class="lead">Le premier projet est presque prêt. Il lui manque ce que je ne peux pas faire seul : des gens qui l'essaient pour de vrai et qui me disent ce qu'ils en pensent.</p>
+<p class="sig">Loris, Soleris Studio</p>
+</div>
+<svg viewBox="0 0 480 400" role="img" aria-label="Un soleil qui se lève derrière l'horizon, en aplats jaune, corail et violet">
+<rect width="480" height="400" fill="#823cff"/>
+<circle cx="240" cy="300" r="210" fill="#ff6f65"/>
+<circle cx="240" cy="300" r="150" fill="#feb606"/>
+<circle cx="240" cy="300" r="92" fill="#ffd36b"/>
+<rect y="300" width="480" height="100" fill="#0d1430"/>
+<rect x="60" y="322" width="360" height="6" rx="3" fill="#feb606" opacity=".85"/>
+<rect x="120" y="344" width="240" height="6" rx="3" fill="#ff6f65" opacity=".7"/>
+<rect x="180" y="366" width="120" height="6" rx="3" fill="#823cff" opacity=".8"/>
+</svg>
+</div></div>
+
+<section class="alt"><div class="w">
+<h2>Où j'en suis</h2>
+<p class="intro">Le premier projet s'appelle Eolune. Il est construit ; il doit maintenant passer entre de vraies mains avant de sortir.</p>
+<div class="proj"><img src="../icon.png" alt="Icône d'Eolune : une lune au-dessus de l'eau"><div><h3>Eolune</h3><p style="margin:6px 0 0">Respirer, méditer, mieux dormir. Une appli calme pour iPhone et Android, en français, anglais, espagnol, italien et allemand.</p></div></div>
+<ol class="steps">
+<li class="done"><b>L'idée</b><span>Ce que l'appli doit faire, et ne pas faire</span></li>
+<li class="done"><b>La construction</b><span>L'appli, ses textes et ses voix, en cinq langues</span></li>
+<li class="now"><b>Les tests</b><span>On en est là : de vrais téléphones, de vraies personnes</span></li>
+<li><b>La sortie</b><span>Sur l'App Store et Google Play</span></li>
+</ol>
+<p class="intro" style="margin:32px 0 0">Après Eolune viendront des jeux et de la musique électronique. Ils sont en préparation ; je n'en dis pas plus tant qu'il n'y a rien à montrer.</p>
+</div></section>
+
+<section><div class="w">
+<h2>Ce que je recherche</h2>
+<p class="intro">Quatre choses, par ordre d'urgence. Une seule suffit déjà à m'aider.</p>
+<div class="grid">
+<div class="card"><div class="n">15</div><h3>Testeurs pour Eolune</h3><p>Avant de publier une appli, Google demande qu'au moins 12 personnes la testent pendant 14 jours d'affilée. J'en cherche 15 pour avoir de la marge, sur Android et sur iPhone.</p><p class="how">Il te faut un téléphone et l'envie d'essayer. Tu l'utilises comme tu veux, et tu me dis ce qui cloche.</p></div>
+<div class="card"><div class="n">4</div><h3>Relecteurs de langue maternelle</h3><p>Anglais, espagnol, italien, allemand. Les textes de l'appli, de sa fiche sur les boutiques et de ses conditions ont besoin d'une oreille qui parle la langue depuis toujours.</p><p class="how">Des textes courts. Tu me signales ce qui sonne faux, même un seul mot.</p></div>
+<div class="card"><div class="n">1</div><h3>Semaine de vrais retours</h3><p>Ce qui t'aide, ce qui te gêne, ce qui manque. Une critique honnête vaut plus qu'un compliment poli, et je préfère l'entendre avant la sortie qu'après.</p><p class="how">Un message après une semaine d'usage, aussi court que tu veux.</p></div>
+<div class="card"><div class="n">+</div><h3>Curieux pour la suite</h3><p>Des joueurs pour essayer les premiers jeux, des oreilles pour la musique, et des gens qui aiment ce genre de petit projet fait main.</p><p class="how">Écris-moi simplement ce qui t'intéresse ; je te préviens quand il y a quelque chose à essayer.</p></div>
+</div>
+</div></section>
+
+<section class="alt"><div class="w">
+<h2>Ce qui ne changera pas</h2>
+<p class="intro">Si tu m'aides, voici ce que tu aides à construire.</p>
+<ul class="rules">
+<li><b>Tes données restent chez toi.</b><span>Eolune ne collecte rien : pas de compte, pas de mesure d'audience, pas de pistage.</span></li>
+<li><b>Pas de publicité.</b><span>Ni dans l'appli, ni dans ce qui viendra après.</span></li>
+<li><b>Pas d'abonnement.</b><span>L'essentiel est gratuit. Le reste se débloque par un achat unique.</span></li>
+<li><b>Pas de fausses promesses.</b><span>Eolune aide à se détendre ; elle ne soigne rien. Chaque bienfait annoncé a sa source.</span></li>
+</ul>
+</div></section>
+
+<section class="cta"><div class="w">
+<div>
+<h2>Envie d'aider ?</h2>
+<p>Écris-moi un mot. Dis-moi ce que tu veux faire et, pour les tests, si tu as un Android ou un iPhone. Je réponds moi-même à chaque message.</p>
+<div class="subj" aria-label="Exemples d'objets de message"><span>Testeur Android</span><span>Testeur iPhone</span><span>Relecture espagnol</span><span>Les jeux m'intéressent</span></div>
+</div>
+<div class="mail">
+<div class="addr">contact@soleris.app</div>
+<div class="row"><button id="cp" type="button">Copier l'adresse</button></div>
+<small id="st" aria-live="polite">Ou écris directement : <a href="mailto:contact@soleris.app">ouvrir ma messagerie</a></small>
+</div>
+</div></section>
+
+<footer><div class="w"><span>© 2026 Soleris Studio · Studio indépendant · applications, jeux, musique</span><span>En développement · <a href="../">soleris.app</a></span></div></footer>
+
+<script>
+{
+const b=document.getElementById('cp'),s=document.getElementById('st');
+b.addEventListener('click',async()=>{
+try{await navigator.clipboard.writeText('contact@soleris.app');b.textContent='Adresse copiée'}
+catch(e){b.textContent='Sélectionne l’adresse au-dessus'}
+setTimeout(()=>{b.textContent='Copier l’adresse'},2500);
+});
+}
+</script>
+</body>
+</html>
