@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Soleris Studio</title><meta name="description" content="Independent studio · apps, games, music"><meta name="theme-color" content="#0d1430"><link rel="canonical" href="https://soleris.app/"><meta property="og:type" content="website"><meta property="og:site_name" content="Soleris Studio"><meta property="og:title" content="Soleris Studio"><meta property="og:description" content="Independent studio · apps, games, music"><meta property="og:url" content="https://soleris.app/"><meta property="og:image" content="https://soleris.app/og.png"><meta name="twitter:card" content="summary_large_image"><meta name="claude:search" content="Website of an independent one-person studio making apps, games and music, available in five languages. It presents the studio, shows its first app, a meditation and sleep app, with links to its support, privacy and terms pages, and says the site is still in development. Dark navy look with the studio logo, a thumbs-up shaped like an S in an orange to purple gradient."><link rel="icon" type="image/png" href="favicon.png?v=2"><link rel="apple-touch-icon" href="apple-touch-icon.png?v=2"><link rel="stylesheet" href="fonts/fonts.css"><style>:root{--bg:#0d1430;--card:#161f45;--line:#263064;--ink:#f3efe4;--mute:#aab0c8;--gold:#f2b84b}
+<title>Soleris Studio</title><meta name="description" content="Independent studio · apps, games, music"><meta name="theme-color" content="#0d1430"><link rel="canonical" href="https://soleris.app/"><meta property="og:type" content="website"><meta property="og:site_name" content="Soleris Studio"><meta property="og:title" content="Soleris Studio"><meta property="og:description" content="Independent studio · apps, games, music"><meta property="og:url" content="https://soleris.app/"><meta property="og:image" content="https://soleris.app/og.png"><meta name="twitter:card" content="summary_large_image"><meta name="claude:search" content="Website of an independent one-person studio making apps, games and music, available in five languages. It presents the studio, shows its first app, a meditation and sleep app, with links to its support, privacy and terms pages, and says the site is still in development. Dark navy look with the studio logo, a thumbs-up shaped like an S in a yellow to purple gradient."><link rel="icon" type="image/png" href="favicon.png?v=2"><link rel="apple-touch-icon" href="apple-touch-icon.png?v=2"><link rel="stylesheet" href="fonts/fonts.css"><style>:root{--bg:#0d1430;--card:#161f45;--line:#263064;--ink:#f3efe4;--mute:#aab0c8;--gold:#f2b84b}
 @media (prefers-color-scheme: light){:root:not([data-theme=dark]){--bg:#fbf6ea;--card:#ffffff;--line:#e8dfc8;--ink:#1d2557;--mute:#5a6085;--gold:#8a5a00}}
 :root[data-theme=light]{--bg:#fbf6ea;--card:#ffffff;--line:#e8dfc8;--ink:#1d2557;--mute:#5a6085;--gold:#8a5a00}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
@@ -17,22 +17,23 @@ nav.l button[aria-pressed="true"]{border-color:var(--gold)}section[data-l]{displ
 .proj{display:flex;gap:16px;align-items:flex-start}.proj img{width:64px;height:64px;border-radius:15px;flex:none}
 .row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}.badge{font-size:.78rem;border:1px solid var(--gold);color:var(--gold);border-radius:99px;padding:1px 9px;white-space:nowrap}
 .links{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:4px;font-size:.95rem}.more{margin-top:12px}
-footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--mute);font-size:.9rem}.proj .shots{display:flex;gap:8px;margin-top:14px}.proj .shots img{width:31%;max-width:130px;height:auto;border-radius:12px;border:1px solid var(--line)}.shift{color:var(--ink)!important}.rec{border-color:var(--gold)}.rec p{color:var(--ink)}</style><style>#sl-intro{position:fixed;inset:0;z-index:2147483000;background:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:1;transition:opacity .55s ease}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--mute);font-size:.9rem}.proj .shots{display:flex;gap:8px;margin-top:14px}.proj .shots img{width:31%;max-width:130px;height:auto;border-radius:12px;border:1px solid var(--line)}.shift{color:var(--ink)!important}.rec{border-color:var(--gold)}.rec p{color:var(--ink)}</style><style>#sl-intro{position:fixed;inset:0;z-index:2147483000;background:#112044;display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:1;transition:opacity .7s ease}
 #sl-intro.out{opacity:0;pointer-events:none}
-#sl-intro video,#sl-intro img{width:min(86vmin,560px);height:min(86vmin,560px);object-fit:contain;filter:brightness(1.025);-webkit-mask-image:radial-gradient(circle,#000 58%,transparent 72%);mask-image:radial-gradient(circle,#000 58%,transparent 72%)}
-#sl-intro img{position:absolute}
-#sl-intro video{position:relative}
-</style><noscript><style>#sl-intro{display:none}section[data-l="en"]{display:block!important}nav.l{display:none}</style></noscript></head><body><div id="sl-intro" role="img" aria-label="Soleris Studio"><img src="intro/poster.jpg" alt="" aria-hidden="true"><video src="intro/soleris-intro.mp4" poster="intro/poster.jpg" muted playsinline autoplay preload="auto" aria-hidden="true"></video></div>
+body:has(#sl-intro:not(.out)){background:#112044}
+#sl-intro img{width:min(46vmax,96vmin,560px);height:min(46vmax,96vmin,560px);max-width:none;opacity:0}
+#sl-intro.in img{opacity:1;animation:sl-in .9s ease-out both,sl-breathe 2.6s ease-in-out both}
+@keyframes sl-in{from{opacity:0}to{opacity:1}}
+@keyframes sl-breathe{from{transform:scale(1)}to{transform:scale(1.05)}}
+</style><noscript><style>#sl-intro{display:none}section[data-l="en"]{display:block!important}nav.l{display:none}</style></noscript></head><body><div id="sl-intro" role="img" aria-label="Soleris Studio"><img src="intro/soleris-intro.webp" alt="" width="1180" height="1180" fetchpriority="high"></div>
 <script>(function(){var o=document.getElementById("sl-intro");if(!o)return;
 var skip=false;try{skip=sessionStorage.getItem("sl.intro")==="1"||(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches);}catch(e){}
 if(skip){o.remove();return;}
-var d=false,v=o.querySelector("video");if(v)v.muted=true;
-function end(){if(d)return;d=true;try{sessionStorage.setItem("sl.intro","1");}catch(e){}o.classList.add("out");setTimeout(function(){o.remove();},700);}
+var d=false,i=o.querySelector("img");
+function end(){if(d)return;d=true;try{sessionStorage.setItem("sl.intro","1");}catch(e){}document.removeEventListener("keydown",end);o.classList.add("out");setTimeout(function(){o.remove();},750);}
+function start(){if(d||o.classList.contains("in"))return;o.classList.add("in");setTimeout(end,2000);}
 o.addEventListener("click",end);document.addEventListener("keydown",end);
-if(v){v.addEventListener("ended",end);v.addEventListener("error",end);
-var p=v.play();if(p&&p.catch)p.catch(end);
-setTimeout(function(){if(!d&&v.currentTime<0.05)end();},2500);}
-setTimeout(end,5500);})();
+if(i.decode)i.decode().then(start,end);else if(i.complete)start();else{i.onload=start;i.onerror=end;}
+setTimeout(function(){if(!o.classList.contains("in"))end();},2500);setTimeout(end,5500);})();
 </script><main>
 <header><h1><img src="logo.png?v=2" alt="Soleris Studio" width="136" height="136"></h1><div><p class="tag" data-l="fr" lang="fr" hidden>Studio indépendant · applications, jeux, musique</p><p class="tag" data-l="en" lang="en" hidden>Independent studio · apps, games, music</p><p class="tag" data-l="es" lang="es" hidden>Estudio independiente · apps, juegos, música</p><p class="tag" data-l="it" lang="it" hidden>Studio indipendente · app, giochi, musica</p><p class="tag" data-l="de" lang="de" hidden>Unabhängiges Studio · Apps, Spiele, Musik</p></div></header>
 <nav class="l"><button data-l="fr" lang="fr">Français</button><button data-l="en" lang="en">English</button><button data-l="es" lang="es">Español</button><button data-l="it" lang="it">Italiano</button><button data-l="de" lang="de">Deutsch</button></nav>
